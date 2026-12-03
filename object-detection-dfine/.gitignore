@@ -1,0 +1,33 @@
+# Downloaded datasets, caches and temporary files
+data/
+.cache/
+*.part
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+*.pem
+*.key
+
+# Model weights / exports
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+saved_model/
+checkpoints/
+
+# Private working notebooks
+*_completed_pl.ipynb
+*_revised.ipynb

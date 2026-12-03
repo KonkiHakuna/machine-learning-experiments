@@ -1,0 +1,9 @@
+# Dependency ranges from the original notebook; not an exact environment lock.
+keras>=3.12,<4
+keras-hub>=0.26,<1
+tensorflow
+numpy
+pandas
+matplotlib
+pillow
+notebook

@@ -10,7 +10,7 @@ The projects explore model architectures, training strategies, regularization, g
 | --- | --- | --- |
 | [MLP - Nonlinear Classification](./mlp-nonlinear-classification/) | Neural networks, binary classification, dropout | Completed |
 | CNN & Transfer Learning | Image classification, convolutional neural networks | Upcoming |
-| Object Detection | Pretrained object detection models | Upcoming |
+| [Person Detection with D-FINE](./object-detection-dfine/) | Pretrained object detection, confidence thresholds, inference latency | Completed |
 | [Autoencoders & VAE](./autoencoders-vae/) | Representation learning, generative models, latent space analysis | Completed |
 
 ## Technologies
@@ -18,7 +18,7 @@ The projects explore model architectures, training strategies, regularization, g
 - Python
 - NumPy
 - Pandas
-- TensorFlow / Keras
+- TensorFlow / Keras / KerasHub
 - Scikit-learn
 - Matplotlib
 - Jupyter Notebook
@@ -29,11 +29,11 @@ Each experiment includes:
 
 - A Jupyter notebook with the complete implementation.
 - Experiment methodology and model architecture.
-- Training and evaluation procedures.
+- Training and/or evaluation procedures.
 - Quantitative results and visualizations.
 - Analysis, conclusions, and limitations.
 - A dedicated README and dependency requirements.
 
 ## Background
 
-These projects were developed as part of my Computer Science studies, with a specialization in Generative AI.
+These projects were developed as part of my Computer Science studies, with a specialization in Generative AI at the Polish-Japanese Academy of Information Technology (PJAIT).
